@@ -1,8 +1,8 @@
 opentelemetry.api
-opentelemetry.sdk>=1.27.0
-opentelemetry.exporter.otlp.proto.grpc
-opentelemetry.exporter.otlp.proto.http
-opentelemetry.instrumentation.logging
+opentelemetry.sdk>=1.46.1
+opentelemetry.exporter.otlp.proto.grpc>=1.46.1
+opentelemetry.exporter.otlp.proto.http>=1.46.1
+opentelemetry.instrumentation.logging>=0.67b1
 pyrfc3339
 # ghapi 2.x is async-by-default and breaks our sync API calls
 ghapi<2
