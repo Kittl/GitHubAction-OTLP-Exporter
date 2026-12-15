@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.2.1](https://github.com/Kittl/GitHubAction-OTLP-Exporter/compare/v4.2.0...v4.2.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **otel:** restore compatibility with OpenTelemetry 1.46 ([#14](https://github.com/Kittl/GitHubAction-OTLP-Exporter/issues/14)) ([988f71c](https://github.com/Kittl/GitHubAction-OTLP-Exporter/commit/988f71c440392c05c88c8c96986d50602d7a8248))
+
 ## [4.2.0](https://github.com/Kittl/GitHubAction-OTLP-Exporter/compare/v4.1.1...v4.2.0) (2026-09-03)
 
 
